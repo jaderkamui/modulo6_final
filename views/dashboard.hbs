@@ -1,0 +1,32 @@
+<h2>Dashboard</h2>
+
+{{#each tableros}}
+  <section class="tablero">
+    <h3>{{this.nombre}}</h3>
+
+    <div class="listas-container">
+      {{#each this.listas}}
+        <div class="lista">
+          <h4>{{this.titulo}}</h4>
+          <div class="tarjetas">
+            {{#each this.tarjetas}}
+              <div class="tarjeta">
+                <strong>{{this.titulo}}</strong>
+                <p>{{this.descripcion}}</p>
+              </div>
+            {{/each}}
+          </div>
+
+          <!-- Formulario para añadir nueva tarjeta a esta lista -->
+          <form action="/nueva-tarjeta" method="POST">
+            <input type="hidden" name="tableroId" value="{{../id}}">
+            <input type="hidden" name="listaId" value="{{this.id}}">
+            <input type="text" name="titulo" placeholder="Nueva tarea..." required>
+            <textarea name="descripcion" placeholder="Descripción (opcional)" rows="2"></textarea>
+            <button type="submit">+ Añadir</button>
+          </form>
+        </div>
+      {{/each}}
+    </div>
+  </section>
+{{/each}}

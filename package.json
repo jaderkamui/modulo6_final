@@ -1,0 +1,13 @@
+{
+  "name": "ef-m6",
+"version": "1.0.0",
+  "description": "KanbanPro - Sprint 1",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "hbs": "^4.2.0"
+  }
+}

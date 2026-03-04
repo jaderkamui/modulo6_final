@@ -1,0 +1,53 @@
+{
+  "tableros": [
+    {
+      "id": 1,
+      "nombre": "Proyecto Personal",
+      "listas": [
+        {
+          "id": "todo",
+          "titulo": "Por hacer",
+          "tarjetas": [
+            {
+              "id": 1,
+              "titulo": "Investigar tecnologías",
+              "descripcion": "Revisar React vs Vue"
+            },
+            {
+              "id": 2,
+              "titulo": "Diseñar wireframes",
+              "descripcion": "Figma básico"
+            },
+            {
+              "id": 1772624599709,
+              "titulo": "lol",
+              "descripcion": "prueba"
+            }
+          ]
+        },
+        {
+          "id": "doing",
+          "titulo": "En progreso",
+          "tarjetas": [
+            {
+              "id": 3,
+              "titulo": "Configurar proyecto base",
+              "descripcion": "Express + Handlebars"
+            }
+          ]
+        },
+        {
+          "id": "done",
+          "titulo": "Hecho",
+          "tarjetas": [
+            {
+              "id": 4,
+              "titulo": "Inicializar repo GitHub",
+              "descripcion": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
